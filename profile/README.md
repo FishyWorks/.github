@@ -1,6 +1,6 @@
 # Fishy Works
 
-**Fishy Works 是一个专注于动画、漫画与游戏（ACG）的开源开发组织。** 我们用现代软件工程方法维护经典引擎、改进创作工具，探索 AI 在作品检索、开发与调试中的应用。
+**Fishy Works 是一个专注于 ACG 领域的开源团队。** 我们用现代软件工程方法维护经典引擎、改进创作工具，探索 AI 在作品检索、开发与调试中的应用。
 
 一部老游戏，可能是一个人想重温的故事，也是另一个人想学做游戏的起点。我们希望多年后，玩家依然能打开这部作品。那些好奇某段演出是怎么做出来的人，也能从引擎代码里找到答案，用同一套工具讲自己的故事。
 
@@ -23,7 +23,7 @@
 <details>
 <summary>English</summary>
 
-**Fishy Works is an open-source collective focused on anime, comics, and games.** We use modern software engineering practices to maintain classic engines and improve creative tools. We also explore how AI can help creators and developers in their day-to-day work.
+**Fishy Works is an open-source team focused on ACG.** We use modern software engineering practices to maintain classic engines and improve creative tools. We also explore how AI can help creators and developers in their day-to-day work.
 
 For one player, an old game is a story worth revisiting. For another, it’s the reason they want to make a game of their own. Years later, we want people to be able to play it, understand how it works, and use familiar tools to tell their own stories.
 
