@@ -1,46 +1,46 @@
 # Fishy Works
 
-**Fishy Works 是一个专注于 ACG 领域的开源团队。** 我们用现代软件工程方法维护经典引擎、改进创作工具，探索 AI 在作品检索、开发与调试中的应用。
+我们是一群喜欢 ACG 的开发者，致力于用现代软件工程与人工智能改善 ACG 领域的开发、创作与体验。
 
-一部老游戏，可能是一个人想重温的故事，也是另一个人想学做游戏的起点。我们希望多年后，玩家依然能打开这部作品。那些好奇某段演出是怎么做出来的人，也能从引擎代码里找到答案，用同一套工具讲自己的故事。
+我们喜欢经典的作品，也对创造这些作品的技术充满好奇。维护那些值得延续的开源项目，改善沿用多年的创作工具，尝试将新的技术带入这个领域，是我们聚在一起的原因。
 
-## 我们的方向
+### 我们关注什么
 
-- **传承** — 接续有价值的开源项目，保留原作者和贡献者的工作。遇到旧作在新系统上无法运行的问题，我们会追查原因，把能复现问题的例子留作测试。
-- **现代化** — 让创作者更容易搭起开发环境，也更容易弄清作品运行时发生了什么。比如，剧本里明明写了角色登场，画面上却看不到人。我们希望创作者能直接查看图层的位置、可见性和遮挡关系，找到出错的那一步。
-- **AI 融合** — 让 AI 助手通过明确的接口查询资料、比较版本，给出可以核对的出处。我们也在探索如何让它读懂引擎状态，协助排查脚本错误、运行测试和整理素材。
+- **传承**　让经典引擎和作品在今天的设备上继续运行。
+- **现代化**　为 ACG 开发者和创作者提供更好用的工具。
+- **人工智能**　探索 AI 在内容检索、资源管理、开发与调试中的可能性。
 
-## 项目
+### 开源项目
 
-### [KRKRSDL3](https://github.com/FishyWorks/krkrsdl3)
+**[KRKRSDL3](https://github.com/FishyWorks/krkrsdl3)**
 
-基于 C++17 和 SDL3 的跨平台吉里吉里（KiriKiri）视觉小说引擎。我们持续修复旧作在现代系统上的兼容性问题，也在开发 KRKR DevTools，让创作者能在游戏运行时查看日志、检查图层和观察性能。
+基于 C++17 和 SDL3 的跨平台吉里吉里视觉小说引擎，在兼顾旧作兼容性的同时，为新作品的开发提供现代化的运行环境与调试工具。
 
-### [EH Index MCP](https://github.com/RichardGuan1/eh-index-mcp)
+**[EH Index MCP](https://github.com/RichardGuan1/eh-index-mcp)**
 
-为 AI 助手提供检索 E-Hentai 和 ExHentai 的只读接口。同一部作品有多个译本或重复上传时，你可以让助手按作品归组、比较版本，并沿着保留的来源链接逐项核对。
+面向 E-Hentai 和 ExHentai 的只读 MCP 服务，让 AI 助手能够检索作品、整理译本、比较版本并追溯来源。
 
 <details>
 <summary>English</summary>
 
-**Fishy Works is an open-source team focused on ACG.** We use modern software engineering practices to maintain classic engines and improve creative tools. We also explore how AI can help creators and developers in their day-to-day work.
+We’re a group of developers who love ACG. We use modern software engineering and AI to improve how people create and enjoy the works they love.
 
-For one player, an old game is a story worth revisiting. For another, it’s the reason they want to make a game of their own. Years later, we want people to be able to play it, understand how it works, and use familiar tools to tell their own stories.
+We love the classics, and we’re curious about the technology behind them. That curiosity brought us together to keep open-source projects alive, improve the tools creators have used for years, and try out new ideas.
 
-## Our focus
+### What we care about
 
-- **Preservation** — We carry open-source projects forward and preserve the work of their authors and contributors. When an older title stops working on a new system, we investigate the cause and turn reproducible cases into regression tests.
-- **Modernization** — We want to make it easier to set up a project and understand what happens as it runs. If a script brings a character onstage but the screen stays empty, creators should be able to inspect the character’s layer, check its position and visibility, and see what might be covering it.
-- **AI integration** — We give AI assistants tools to search collections, compare editions, and cite sources people can check. We’re also exploring how assistants could use engine data to help diagnose script errors, run tests, and organize assets.
+- **Preservation** — Keeping classic engines and the games built with them running on today’s devices.
+- **Modernization** — Making tools easier to use for ACG developers and creators.
+- **AI** — Exploring how AI can help with search, asset management, development, and debugging.
 
-## Projects
+### Open-source projects
 
-### [KRKRSDL3](https://github.com/FishyWorks/krkrsdl3)
+**[KRKRSDL3](https://github.com/FishyWorks/krkrsdl3)**
 
-A cross-platform KiriKiri visual novel engine built with C++17 and SDL3. Alongside compatibility work for existing titles, we’re building KRKR DevTools so creators can read logs, inspect layers, and monitor performance while the game runs.
+A cross-platform KiriKiri visual novel engine built with C++17 and SDL3. We work on compatibility with older games while developing a modern runtime and debugging tools for new titles.
 
-### [EH Index MCP](https://github.com/RichardGuan1/eh-index-mcp)
+**[EH Index MCP](https://github.com/RichardGuan1/eh-index-mcp)**
 
-A read-only MCP server for searching E-Hentai and ExHentai. When a work has several translations or duplicate uploads, you can ask an AI assistant to group them, compare editions, and link back to the original listings for verification.
+A read-only MCP server for E-Hentai and ExHentai that lets AI assistants search for works, group translations, compare editions, and link back to the original listings.
 
 </details>
